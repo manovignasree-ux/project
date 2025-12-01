@@ -1,2 +1,2 @@
 # project
-<h1>my name is mano</h1>
+<h1>my name is o</h1>
