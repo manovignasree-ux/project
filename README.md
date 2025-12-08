@@ -1,3 +1,3 @@
 # project
-<h1>my name is o</h1>
+<h1>my name is mo</h1>
 
